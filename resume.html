@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syeda Aiza | Portfolio</title>
+<link rel="icon" type="image/x-icon" sizes="32x32" href="download.svg">
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome for Icons -->
+<script src="https://kit.fontawesome.com/4adf6d3f16.js" crossorigin="anonymous"></script>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    align-items: center;
+}
+
+nav h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    padding: 80px 0;
+}
+
+.hero h2 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.hero span {
+    color: #38bdf8;
+}
+
+.hero p {
+    margin-top: 20px;
+    max-width: 600px;
+    color: #94a3b8;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 20px;
+    background: #38bdf8;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.section h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.skills span {
+    display: inline-block;
+    background: #1e293b;
+    padding: 8px 14px;
+    margin: 6px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h4 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.card a i {
+    margin-right: 6px;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #64748b;
+    font-size: 14px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<nav>
+    <h1>Aiza</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="about">
+    <h2>Hello, I'm <span>Aiza</span></h2>
+    <p>
+        Computer Science student passionate about data analysis and extracting insights from complex datasets. 
+        Skilled in SQL, Python, and Power BI. I build data-driven dashboards and analytical solutions.
+    </p>
+    <a href="#projects" class="btn">View Projects</a>
+</section>
+
+<section class="section">
+    <h3>Technical Skills</h3>
+    <div class="skills">
+        <span>SQL</span>
+        <span>Python</span>
+        <span>Pandas</span>
+        <span>Power BI</span>
+        <span>Excel</span>
+        <span>Data Visualization</span>
+        <span>MySQL</span>
+        <span>Git</span>
+    </div>
+</section>
+
+<section class="section" id="projects">
+    <h3>Projects</h3>
+    <div class="projects">
+
+        <div class="card">
+            <h4>Sales Data Analysis</h4>
+            <p>Analyzed 10,000+ sales records using Python and SQL to identify revenue trends and top-performing products. Built interactive dashboard for insights.</p>
+            <a href="#" target="_blank"><i class="fab fa-github"></i>View on GitHub</a>
+        </div>
+
+        <div class="card">
+            <h4>Customer Churn Analysis</h4>
+            <p>Performed exploratory data analysis to identify churn patterns. Used data visualization techniques to highlight retention strategies.</p>
+            <a href="#" target="_blank"><i class="fab fa-github"></i>View on GitHub</a>
+        </div>
+
+        <div class="card">
+            <h4>Netflix Dataset Insights</h4>
+            <p>Explored Netflix dataset to uncover content distribution trends and genre popularity using Pandas and Matplotlib.</p>
+            <a href="#" target="_blank"><i class="fab fa-github"></i>View on GitHub</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h3>Contact</h3>
+    <p>Email: syedaaiza2004@gmail.com</p>
+    <p>
+        <a href="https://www.linkedin.com/in/syeda-aiza/" style="color:#38bdf8;">LinkedIn</a> |
+        <a href="https://github.com/aiza45" style="color:#38bdf8;">GitHub</a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Syeda Aiza. All rights reserved.
+</footer>
+
+</div>
+
+<script>
+// Smooth Scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+        });
+    });
+});
+</script>
+
+</body>
+</html>
